@@ -189,6 +189,7 @@ The skills load by themselves when the task matches. A short `SessionStart` hook
 |---|---|
 | `working-agreement` | Every task: checklist flow, you decide, name the picks, subagent briefs, git rules |
 | `code-style` | Writing or cleaning code: the cleanup guide, libraries, licences, errors, data rules |
+| `no-slop` | Every diff, and codebase audits: junk an LLM adds, the bugs it hides, and what only looks like slop |
 | `testing-rules` | Tests: contracts not copy, no model names, no tests for switches, targeted runs |
 | `frontend-ui` | UI: respect what exists, no hardcoded sizes, screens fit the window, server-side permissions, help docs |
 | `modern-web-guidance` | Any HTML, CSS or browser-side JS: Google Chrome's current web-platform guides, searched before writing (Apache-2.0, unchanged) |

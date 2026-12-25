@@ -25,5 +25,8 @@ A stated visual constraint ("the scrollbar must stop there", "the diagram must n
 
 ## Check
 - Light, dark and phone width. Measure overflow (`scrollWidth` vs `clientWidth`).
+- **Several screens, at the same time.** Dashboards, tiles and layouts are checked at a small laptop (1280×720, 1366×768), a larger one (1440×900), a desktop (1920×1080) and a big monitor (2560 wide). Say which sizes you ran.
+- **Pixel density 1 as well as 2.** A Mac screen is 2 and hides blurry canvas text that an ordinary monitor shows.
+- **Different users:** a first-time user with nothing saved, and a saved layout opened in a new browser with empty local storage. Block the save requests, or the check rewrites someone's layout.
 - Data answers too: look at the chart before writing a narrative from summary statistics.
 - Performance numbers only from a production build (`next build && next start`), never the dev server.

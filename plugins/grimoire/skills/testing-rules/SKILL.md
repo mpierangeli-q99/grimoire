@@ -19,3 +19,8 @@ description: Use when writing, running, reviewing or deleting tests — what to 
 - Not after string-only edits.
 - Run tests where the app runs (inside the container), all external services mocked.
 - Batch several changes into one test round; don't do a before/after live run per change.
+
+## Before handing over
+- **Run the real case the change is for**, or a full simulation of it: several steps in a row, the stored data read back by the next one, and what the screen shows. A green suite doesn't replace it.
+- Reproduce the failure with the old code first, then show the same case passing with the fix. Report both results.
+- For limits, lower the setting so the case is cheap to run.

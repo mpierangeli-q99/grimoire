@@ -12,6 +12,7 @@ description: Use when touching auth, permissions, agent tools that run model-wri
 - **Never bypass source permissions.** Synced files keep the access list the source gives them; sharing and reuse apply only to our own content. Deleted at the source = deleted for every live path.
 - **Internal errors stay generic** to the user (message + reference); the detail goes to logs only. Never raw exceptions in HTTP responses.
 - Agents never download files from the web; files reach them only when the user attaches them.
+- **Secure a feature without removing it.** Propose the safe way to keep it (reveal on demand, one value per request, its own permission, an audit entry). Removing it is an option the human picks, never the default.
 
 ## Audit method
 1. Read-only agents in parallel, one per area (auth, agent SQL/code, fetching/SSRF, uploads/parsers, secrets/config, deps/licences). Code, not conclusions.

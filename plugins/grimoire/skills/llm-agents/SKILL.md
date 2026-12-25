@@ -41,6 +41,7 @@ description: Use when designing or changing LLM agents, tools, prompts, schemas,
 - Web answers without source links fall back to a search that has them.
 - Exports draw charts or show tables; never raw JSON.
 - Integrate declared values verbatim; show discrepancies as plain prose.
+- **Valid against the schema is not complete.** Strict structured output guarantees the shape, not that every row came. Splitting, numbering, merging and counting live in code; a count that doesn't match fails loudly, and nothing partial is saved in silence.
 
 ## Models and providers
 - Exact model pins. Swaps are the human's call, with evidence.

@@ -39,3 +39,4 @@ description: Use when writing, cleaning or reviewing backend/application code â€
 - Timeouts: one lowered default; override only where measurements show frequent failure.
 - Services don't share data through Redis keys; cross-service signals go over HTTP.
 - Never loosen a matcher to recover data. Security restrictions stay; change the caller.
+- **Joining or regenerating migrations loses their data steps.** The generator only knows the models. List every hand-written data or SQL step in the old ones, carry each over, then build an empty database from the migrations and check the rows they should create. A developer's own database already has those rows, so it hides the loss.
